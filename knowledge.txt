@@ -94,7 +94,7 @@ Joydeep uses React's local state and Context API for simpler state requirements 
 Here are ready-to-add RAG knowledge base entries continuing directly from **Topic 26**, formatted to match the style and chunking structure of your existing document.
 
 Topic 27: Project - Lens LM (Overview & Purpose)
-Lens LM (deployed at lenslm.vercel.app) is a full-stack Retrieval-Augmented Generation (RAG) document intelligence web application and AI assistant developed by Joydeep Paul. It is designed to answer user questions by retrieving relevant context from structured knowledge documents and combining vector search with conversational AI responses. Beyond standard text chat, Lens LM focuses on delivering an interactive, responsive, and accessible experience across both desktop and mobile devices.
+Lens LM (deployed at lens-lm.vercel.app) is a full-stack Retrieval-Augmented Generation (RAG) document intelligence web application and AI assistant developed by Joydeep Paul. It is designed to answer user questions by retrieving relevant context from structured knowledge documents and combining vector search with conversational AI responses. Beyond standard text chat, Lens LM focuses on delivering an interactive, responsive, and accessible experience across both desktop and mobile devices.
 
 Topic 28: Lens LM - RAG Pipeline, Backend & Authentication
 Under the hood, Lens LM uses a RAG architecture that parses documents with tools such as pdf2json and indexes knowledge chunks in a Chroma vector database for semantic search. When a user submits a query, the backend retrieves the most relevant context before generating a grounded response. On the application side, Lens LM supports RESTful API communication, email OTP authentication, and persistent chat history management so authenticated users can manage past conversations seamlessly.
@@ -107,3 +107,28 @@ Lens LM features a clean, responsive interface styled with Tailwind CSS and sema
 
 Topic 31: Lens LM - AI Assistant Behavior & Operational Rules
 Lens LM follows explicit operational guidelines to keep responses consistent, accurate, and grounded in its knowledge base. It attributes Joydeep Paul as its developer, avoids using em dashes in generated responses, and redirects unknown or out-of-scope queries to a contact page rather than inventing unverified answers. These rules help maintain reliability and prevent hallucinations when visitors use the assistant to learn about Joydeep Paul, his skills, or his projects.
+
+Topic 32: Complete Project Directory (Overview)
+Joydeep Paul has built a wide range of projects spanning AI and RAG applications, full-stack MERN web platforms, developer portfolios, interactive web apps, web games, and mobile utilities. His major and notable projects include Lens LM, NeuroCare, Medcare, NoteHub, Educate, Location_Tracker, his Personal Developer Portfolio, Portfolio AI Chatbot, Code Canvas, Jarvis, Google Gemini Clone, PaletteX, Rentease, ABSTRACT, Bharat Vraman, Asansol Engineering College Web Pages, Twisty Tangle, Grid Wars, React Native Mobile Calculator, Interactive Digital Wedding Invitation, and IRCTC Train Ticket UI Generator.
+
+Topic 33: Projects - Medcare, NoteHub, Educate & Location_Tracker
+Medcare (medcare-book-appointments.netlify.app) is a full-stack MERN medical appointment booking system featuring auto-incrementing patient IDs, OTP password resets via Nodemailer, JWT authentication, and Socket.io online status indicators.
+NoteHub is a full-stack MERN student study-notes sharing platform supporting multi-format file uploads via Multer, collapsible post creation, likes, comments, and downloads.
+Educate is a React and Redux online learning platform featuring course listings, quizzes, search functionality, and role-based user and admin navigation.
+Location_Tracker is a real-time location tracking web application built with Node.js, Express.js, EJS, and Socket.io.
+
+Topic 34: Projects - Code Canvas, Jarvis, Google Gemini Clone & PaletteX
+Code Canvas (codecanvas-cv.netlify.app) is a personal developer portfolio website built by Joydeep Paul featuring GSAP ScrollTrigger animations, interactive Three.js graphics, and a contact management interface.
+Jarvis is a voice-activated AI assistant built with React.js, the Web Speech API, SpeechSynthesis, and the Gemini API.
+Google Gemini Clone is a web application built using HTML, CSS, JavaScript, Marked.js, Highlight.js, and an Express CORS proxy server.
+PaletteX is a web-based AI-assisted digital illustration interface built with React.js and Vite.
+
+Topic 35: Projects - ABSTRACT, College Web Pages & Web Games
+ABSTRACT is an online art exhibition and gallery platform featuring image zoom previews, custom cursors, like toggles, and Firebase Google authentication.
+Asansol Engineering College Web Pages are responsive institutional web pages featuring campus tour video integration and mobile side-panel navigation.
+Twisty Tangle (twisttangle.netlify.app) and Grid Wars (grid-wars.netlify.app) are interactive browser-based web games developed and deployed on Netlify.
+
+Topic 36: Projects - Mobile, Utilities & Creative Web Apps
+React Native Mobile Calculator is a mobile application featuring custom light and OLED-black themes, swipe-to-delete display gestures, and smooth eased value transitions.
+Interactive Digital Wedding Invitation is a web application featuring a pinkish-cream palette, custom typography (Italia, Caps, Atma), Bengali invitation copy, tap-to-open scroll reveals, a rolling countdown timer, a GSAP dress-code carousel, botanical SVGs, snowfall effects, and a draggable bottom-drawer photo gallery.
+IRCTC Train Ticket UI Generator is a downloadable train ticket UI generator web utility.
