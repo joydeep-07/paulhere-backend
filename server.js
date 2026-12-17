@@ -5,6 +5,7 @@ const cors = require("cors");
 
 const chatRoutes = require("./routes/chatRoutes");
 const authRoutes = require("./routes/authRoutes"); // Added Auth Routes
+const { initializeKnowledgeBase } = require("./services/ragService");
 
 const app = express();
 
@@ -36,4 +37,7 @@ app.get("/", (req, res) => {
 // Start server
 app.listen(PORT, () => {
   console.log(`Server Started On Port ${PORT}`);
+  initializeKnowledgeBase().catch((error) => {
+    console.warn(`Knowledge base warmup skipped: ${error.message}`);
+  });
 });
